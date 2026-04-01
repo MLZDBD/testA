@@ -1,0 +1,7 @@
+flask
+requests
+psutil
+pillow
+pyautogui
+python-dotenv
+waitress
